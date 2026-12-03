@@ -11,7 +11,8 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest  # Specify the OS to run the job
-
+  load-test:
+    runs-on: ubuntu-latest
     steps:
       - name: Checkout code
         uses: actions/checkout@v2  # Checks out your repository's code
