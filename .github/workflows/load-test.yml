@@ -19,7 +19,7 @@ jobs:
         uses: apardo04/locust-github-action@master
         with:
           URL: ${{ secrets.APP_URL }}   # required
-          LOCUSTFILE: "locustfile.py"
+          LOCUSTFILE: "test_capacity.py"
           REQUIREMENTS: "requirements.txt"  # optional
           USERS: "50"
           RATE: "10"
